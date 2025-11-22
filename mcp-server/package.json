@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node --experimental-strip-types --no-warnings server.ts"
+    "start": "node --experimental-strip-types --no-warnings server.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node --experimental-strip-types --no-warnings server.ts"
   },
   "keywords": [],
   "author": "",
